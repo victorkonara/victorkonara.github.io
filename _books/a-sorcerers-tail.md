@@ -20,7 +20,7 @@ blurb: |
   It may require being friends with someone who can't read.
 
   Terry Pratchett meets Dungeon Crawler Carl and Puss in Boots in this hilarious Dungeons & Dragons-inspired fantasy novel.
-# Retailer buttons, per edition. UK goes to the Pan Macmillan (Tor UK) page; US goes to Kensington and Barnes & Noble.
+# Retailer buttons, per edition. UK goes to the Pan Macmillan (Tor UK) page; US goes to Kensington, Barnes & Noble and the other US retailers.
 links:
   uk:
     - label: "Pan Macmillan"
@@ -30,6 +30,18 @@ links:
       url: "https://www.kensingtonbooks.com/shop/a-sorcerers-tail-deluxe-stenciled-edges/"
     - label: "Barnes & Noble"
       url: "https://www.barnesandnoble.com/s/9781645663256"
+    - label: "Amazon"
+      url: "https://www.amazon.com/gp/product/1645663280"
+    - label: "Books-A-Million"
+      url: "https://www.booksamillion.com/p/9781645663287"
+    - label: "Bookshop.org"
+      url: "https://bookshop.org/p/books/a-sorcerer-s-tail-victor-konara/246145d0d86191da?ean=9781645663287&affiliate=11584"
+    - label: "Hudson Booksellers"
+      url: "https://hudsonbooksellers.com/book/9781645663348"
+    - label: "Target"
+      url: "https://www.target.com/s?searchTerm=9781645663287"
+    - label: "Walmart"
+      url: "https://www.walmart.com/search/search-ng.do?search_query=9781645663287&ic=16_0&Find=Find&search_constraint=3920"
 endorsements:
   - quote: "Hilarious, heartwarming and so much fun"
     by: "Sarah Beth Durst, No. 1 New York Times bestselling author of The Spellshop"
