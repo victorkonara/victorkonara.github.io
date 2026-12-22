@@ -771,7 +771,7 @@ $callout-types: note, important, highlight, warning, new;
   }
 }
 
-// ── Updates page ───────────────────────────────────────────────
+// ── Reviews page ───────────────────────────────────────────────
 .updates-list {
   display: flex;
   flex-direction: column;
@@ -947,4 +947,24 @@ $callout-types: note, important, highlight, warning, new;
   blockquote { margin: 0 0 0.3rem; font-style: italic; }
 
   cite { font-size: 0.9rem; font-style: normal; opacity: 0.85; }
+}
+
+// Images in posts, via _includes/image.html.
+.photo {
+  margin: 1.5rem auto;
+
+  img { display: block; width: 100%; height: auto; }
+
+  figcaption { margin-top: 0.4rem; font-size: 0.85rem; text-align: center; opacity: 0.85; }
+}
+
+// A row of book covers that wraps on narrow screens.
+.cover-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin: 1.5rem 0;
+
+  .photo { flex: 1 1 160px; max-width: 220px; margin: 0; }
 }

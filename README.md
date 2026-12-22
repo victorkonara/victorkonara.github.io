@@ -2,7 +2,7 @@
 
 This is the source for [victorkonara.com](https://victorkonara.com) — home of *A Sorcerer's Tail* and the Imperial Archive.
 
-The site is built with [Jekyll](https://jekyllrb.com) and is a customized version of the [Just the Docs](https://just-the-docs.com) theme (MIT licensed — see [LICENSE.txt](LICENSE.txt)). Just the Docs normally powers documentation sites; here it's been reworked into an author site with a home page, a books shelf, a "World" reference section (built on the theme's docs/navigation system), an updates blog, and an about page.
+The site is built with [Jekyll](https://jekyllrb.com) and is a customized version of the [Just the Docs](https://just-the-docs.com) theme (MIT licensed — see [LICENSE.txt](LICENSE.txt)). Just the Docs normally powers documentation sites; here it's been reworked into an author site with a home page, a books shelf, a "World" reference section (built on the theme's docs/navigation system), a reviews blog, and an about page.
 
 This README is aimed at the author (or anyone helping out) making day-to-day content changes — adding books, updating the World, posting news, and tweaking the look of the site.
 
@@ -93,19 +93,19 @@ The theme is configured with custom callout styles for this site's voice. In any
 
 Available styles (configured in [`_config.yml`](_config.yml) under `callouts:`): `.note` ("Art's Note"), `.important` ("Official Record"), `.highlight` ("Work in Progress"), `.warning` ("Warning"), `.new` ("Disputed").
 
-## Posting an update
+## Posting a review
 
-News items live in [`_posts/`](_posts/) and appear on the [Updates](updates.md) page, newest first.
+Reviews live in [`_posts/`](_posts/) and appear on the [Reviews](reviews.md) page, newest first.
 
 1. Create a file named `_posts/YYYY-MM-DD-some-title.md` (the date becomes the post date).
 2. Add front matter and content:
    ```yaml
    ---
    title: "Post Title"
-   excerpt: "A short summary shown in the updates list."
+   excerpt: "A short summary shown in the reviews list."
    ---
 
-   The full text of the update, in Markdown.
+   The full text of the review, in Markdown.
    ```
 
 No `layout` or `permalink` is needed — both are set automatically for everything in `_posts/` via `_config.yml`.
@@ -121,7 +121,7 @@ Most global settings live in [`_config.yml`](_config.yml):
 - `title`, `description` — site name and meta description.
 - `footer_content` — the text shown in the footer on every page (HTML allowed).
 - `design:` — colors and fonts, including the `home:` sub-section which controls the home page's pen name, title, subtitle, blurb, and call-to-action colors.
-- `nav_order` on any top-level page (`index.md`, `library.md`, `docs/index.md`, `updates.md`, `about.md`) controls the order of items in the main sidebar.
+- `nav_order` on any top-level page (`index.md`, `library.md`, `docs/index.md`, `reviews.md`, `about.md`) controls the order of items in the main sidebar.
 
 ## Publishing
 

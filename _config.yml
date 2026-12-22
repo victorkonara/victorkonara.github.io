@@ -28,7 +28,7 @@ defaults:
       type: "posts"
     values:
       layout: "post"
-      permalink: /updates/:title/
+      permalink: /reviews/:title/
 
 exclude:
   - update/

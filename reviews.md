@@ -1,15 +1,15 @@
 ---
-title: Updates
+title: Reviews
 layout: default
 nav_order: 7
-permalink: /updates/
-description: "News and updates from Victor Konara!"
+permalink: /reviews/
+description: "Reviews of the books Victor Konara has been reading."
 ---
 
-# Updates
+# Reviews
 {: .no_toc }
 
-News on *A Sorcerer's Tail* and more.
+Books I've been reading, and what I made of them.
 
 <div class="updates-list">
 {% for post in site.posts %}
@@ -19,6 +19,6 @@ News on *A Sorcerer's Tail* and more.
     <div class="update-excerpt">{{ post.excerpt }}</div>
   </div>
 {% else %}
-  <p>No updates yet — check back soon.</p>
+  <p>No reviews yet — check back soon.</p>
 {% endfor %}
 </div>

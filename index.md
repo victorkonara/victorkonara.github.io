@@ -35,7 +35,7 @@ permalink: /
 <a class="arrow left" href="{{ '/claws-and-effect/' | relative_url }}"><span><strong class="arrow-name">The Books</strong><span class="arrow-text">Art the cat, Gary the paladin, and everything going wrong around them.</span><span class="arrow-go">Open the book →</span></span></a>
 <a class="arrow right e" href="{{ '/docs/' | relative_url }}"><span><strong class="arrow-name">The World According to Art</strong><span class="arrow-text">Magic, provinces, politics and records, as explained to a duchess.</span><span class="arrow-go">Read the scrolls →</span></span></a>
 <a class="arrow left s" href="{{ '/maps/' | relative_url }}"><span><strong class="arrow-name">Maps</strong><span class="arrow-text">Chart the known world, from the frozen North to the Rosantic League.</span><span class="arrow-go">Unroll the maps →</span></span></a>
-<a class="arrow right t" href="{{ '/updates/' | relative_url }}"><span><strong class="arrow-name">Updates</strong><span class="arrow-text">News from the road: releases, events, and the odd rumour.</span><span class="arrow-go">Hear the news →</span></span></a>
+<a class="arrow right t" href="{{ '/reviews/' | relative_url }}"><span><strong class="arrow-name">Reviews</strong><span class="arrow-text">Books I've been reading, and what I made of them.</span><span class="arrow-go">Read the reviews →</span></span></a>
 </div>
 </section>
 {%- assign world_root = site.html_pages | where: "title", "The World According to Art" | first -%}
@@ -66,10 +66,10 @@ permalink: /
 </div>
 </section>
 {%- assign latest = site.posts | first -%}
-<section class="vr-section" aria-label="News and about">
+<section class="vr-section" aria-label="Reviews and about">
 <div class="duo">
 {%- if latest -%}
-<div class="vr-panel"><span class="chip">News · {{ latest.date | date: "%-d %B %Y" }}</span><h3><a href="{{ latest.url | relative_url }}">{{ latest.title }}</a></h3><div>{{ latest.excerpt | strip_newlines }}</div><a class="btn-book" href="{{ '/updates/' | relative_url }}">All updates</a></div>
+<div class="vr-panel"><span class="chip">Review · {{ latest.date | date: "%-d %B %Y" }}</span><h3><a href="{{ latest.url | relative_url }}">{{ latest.title }}</a></h3><div>{{ latest.excerpt | strip_newlines }}</div><a class="btn-book" href="{{ '/reviews/' | relative_url }}">All reviews</a></div>
 {%- endif -%}
 <div class="vr-panel"><span class="chip chip-green">About</span><h3>Who is Victor Konara?</h3><a class="btn-book" href="{{ '/about/' | relative_url }}">Meet the author</a></div>
 </div>

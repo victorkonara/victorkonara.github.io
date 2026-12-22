@@ -1,6 +1,8 @@
 {%- assign image_url = include.image -%}
 {%- assign alignment = include.align | default: "center" -%}
 {%- assign caption = include.caption -%}
+{%- assign source = include.source -%}
+{%- assign alt = include.alt | default: caption -%}
 {%- assign width = include.width | default: "100%" -%}
 
 {%- if image_url -%}
@@ -9,9 +11,9 @@
 {%- else -%}
 <figure class="photo photo-{{ alignment }}">
 {%- endif -%}
-  <img src="{{ image_url | relative_url }}" alt="{{ caption }}" />
-  {%- if caption -%}
-    <figcaption>{{ caption }}</figcaption>
+  <img src="{{ image_url | relative_url }}" alt="{{ alt }}" />
+  {%- if caption or source -%}
+    <figcaption>{% if source %}<a href="{{ source }}">{{ caption | default: "Source" }}</a>{% else %}{{ caption }}{% endif %}</figcaption>
   {%- endif -%}
 </figure>
 {%- endif -%}
